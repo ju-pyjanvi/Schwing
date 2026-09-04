@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💰 Schwing
+# 💰 Schwing  
 **AI-Powered Debt Payoff Roadmap Generator**
 
 [![AI Engine](https://img.shields.io/badge/AI-Groq_LLaMA_3.3-FFA500?style=for-the-badge&logo=meta&logoColor=white)](#)
