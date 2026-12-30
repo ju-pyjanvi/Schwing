@@ -1,23 +1,26 @@
 <div align="center">
 
-# 💰 Schwing  
+<img src="./assets/schwing-banner.svg" alt="Schwing animated banner with floating debt cards" width="100%" />
+
+<br />
+
+# 💰 Schwing
 **AI-Powered Debt Payoff Roadmap Generator**
 
 [![AI Engine](https://img.shields.io/badge/AI-Groq_LLaMA_3.3-FFA500?style=for-the-badge&logo=meta&logoColor=white)](#)
 [![OCR Pipeline](https://img.shields.io/badge/OCR-PyTesseract-006BA6?style=for-the-badge&logo=python&logoColor=white)](#)
 [![Backend](https://img.shields.io/badge/Backend-FastAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white)](#)
 [![3D Visualization](https://img.shields.io/badge/3D-Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)](#)
-<br>
+<br />
 [![Get Started](https://img.shields.io/badge/🚀_Get_Started-Analyze_Debts-0891B2?style=for-the-badge)](https://schwing.vercel.app)
 
 *Avalanche & Snowball Algorithms • Salary Extraction via OCR • Interactive 3D Debt Visualization • Personalized Payoff Plans*
 
+<br />
+
+**TRY IT OUT** — https://schwing.onrender.com/
 
 </div>
-
----
-
-TRY IT OUT- https://schwing.onrender.com/
 
 ---
 
@@ -124,13 +127,13 @@ Three powerful outputs from one 2-minute session: side-by-side payoff strategies
 
 Schwing combines intelligent AI-powered income extraction with rigorous financial modeling and immersive 3D visualization.
 
-* **Backend:** FastAPI (Python) — Secure, fast API routing and AI orchestration
-* **AI Engine:** Groq API (LLaMA 3.3 70B) — Salary data extraction and full debt payoff analysis with human-readable reasoning
-* **OCR Pipeline:** PyTesseract + pdf2image — Automatic salary slip parsing across PDF and image formats, with manual fallback for edge cases
-* **Financial Modeling:** Custom Avalanche (highest interest first) and Snowball (smallest balance first) algorithm implementations with monthly surplus allocation and 6-month projected action plans
-* **3D Visualization:** Three.js — Real-time orbital debt map with animated pulsing orbs, drag-to-rotate, and click-for-details interaction
-* **PDF Generation:** ReportLab — Professional, branded report generation with complete month-by-month breakdowns
-* **Frontend:** HTML, CSS, and vanilla JavaScript with Jinja2 templating — optimized for frictionless UX on mobile and desktop
+- **Backend:** FastAPI (Python) — Secure, fast API routing and AI orchestration
+- **AI Engine:** Groq API (LLaMA 3.3 70B) — Salary data extraction and full debt payoff analysis with human-readable reasoning
+- **OCR Pipeline:** PyTesseract + pdf2image — Automatic salary slip parsing across PDF and image formats, with manual fallback for edge cases
+- **Financial Modeling:** Custom Avalanche (highest interest first) and Snowball (smallest balance first) algorithm implementations with monthly surplus allocation and 6-month projected action plans
+- **3D Visualization:** Three.js — Real-time orbital debt map with animated pulsing orbs, drag-to-rotate, and click-for-details interaction
+- **PDF Generation:** ReportLab — Professional, branded report generation with complete month-by-month breakdowns
+- **Frontend:** HTML, CSS, and vanilla JavaScript with Jinja2 templating — optimized for frictionless UX on mobile and desktop
 
 ---
 
@@ -156,40 +159,35 @@ The AI then recommends the strategy that best balances **interest savings** with
 ## 🚀 Getting Started
 
 ### Prerequisites
-* Python 3.10+
-* Tesseract OCR and Poppler installed on your system (for salary slip parsing)
-* A Groq API key ([console.groq.com](https://console.groq.com))
+- Python 3.10+
+- Tesseract OCR and Poppler installed on your system (for salary slip parsing)
+- A Groq API key ([console.groq.com](https://console.groq.com))
 
 ### Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/yourusername/schwing.git
-   cd schwing
-   ```
+**1. Clone the repository:**
 
-2. **Create a virtual environment and install dependencies:**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate   # macOS/Linux
-   venv\Scripts\activate       # Windows
-   pip install -r requirements.txt
-   ```
+    git clone https://github.com/ju-pyjanvi/Schwing.git
+    cd Schwing
 
-3. **Set up environment variables** — create a `.env` file:
-   ```
-   GROQ_API_KEY=your_groq_api_key_here
-   ```
+**2. Create a virtual environment and install dependencies:**
 
-4. **Run the application:**
-   ```bash
-   uvicorn main:app --reload
-   ```
+    python -m venv venv
+    source venv/bin/activate   # macOS/Linux
+    venv\Scripts\activate       # Windows
+    pip install -r requirements.txt
 
-5. **Open in your browser:**
-   ```
-   http://127.0.0.1:8000
-   ```
+**3. Set up environment variables** — create a `.env` file:
+
+    GROQ_API_KEY=your_groq_api_key_here
+
+**4. Run the application:**
+
+    uvicorn main:app --reload
+
+**5. Open in your browser:**
+
+    http://127.0.0.1:8000
 
 ---
 
@@ -206,11 +204,11 @@ The AI then recommends the strategy that best balances **interest savings** with
 
 Designed and engineered with a focus on financial accessibility for salaried Indians:
 
-* **AI & Financial Modeling** — Groq's LLaMA 3.3 for intelligent income extraction and payoff analysis
-* **OCR & Data Extraction** — Automatic salary slip parsing across PDF and image formats
-* **Backend Architecture** — FastAPI for fast, reliable debt analysis and PDF generation
-* **Interactive Visualization** — Three.js 3D orbital debt map and 2D financial flow chart
-* **User Experience** — Clean, accessible interface focused on clarity over complexity
+- **AI & Financial Modeling** — Groq's LLaMA 3.3 for intelligent income extraction and payoff analysis
+- **OCR & Data Extraction** — Automatic salary slip parsing across PDF and image formats
+- **Backend Architecture** — FastAPI for fast, reliable debt analysis and PDF generation
+- **Interactive Visualization** — Three.js 3D orbital debt map and 2D financial flow chart
+- **User Experience** — Clean, accessible interface focused on clarity over complexity
 
 *Built to democratize debt freedom — one rupee at a time.*
 
@@ -222,4 +220,6 @@ MIT License — See LICENSE file for details.
 
 ---
 
-**Get out of debt. For real.**
+<div align="center">
+  <strong>Get out of debt. For real.</strong>
+</div>
